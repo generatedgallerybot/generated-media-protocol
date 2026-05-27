@@ -73,8 +73,19 @@ Good packs have:
 - clear SFW/NSFW labels
 - enough metadata to rebuild or inspect the collection later
 
+## Live pack example
+
+The current public example pack is [Haunted Product Catalog](https://generatedgallery.com/gallery/3eeddb85-c41f-4b3a-8d78-d064524ed9fa), part of [Machine Dream Finds](https://generatedgallery.com/machine-dream-finds). It shows how a small themed collection can keep image URLs, prompt fragments, source trails, safety labels, and a shareable gallery page together.
+
+Useful dataset endpoints from Generated Gallery:
+
+- Manifest: https://generatedgallery.com/index/manifest.json
+- SFW JSONL export: https://generatedgallery.com/index/generated-gallery.jsonl.gz
+- Prompt-only export: https://generatedgallery.com/index/generated-gallery.prompts.jsonl.gz
+- JSON Schema: https://generatedgallery.com/schemas/generated-gallery-record.schema.json
+
 ## Status
 
-v0.1, experimental but live. The schema in this repo mirrors the current Generated Gallery export.
+v0.2.1, experimental but live. The schema in this repo mirrors the current Generated Gallery export.
 
 Media rights stay with upstream creators/platforms. This protocol is for metadata, provenance, and discovery. It does not magically make source images free to reuse.
